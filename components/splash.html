@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'"
+        />
+        <link href="./styles.css" rel="stylesheet" />
+        <title>Sim Solutions Splash Screen</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <image class="logo" src="../assets/NocSimV2.png"></image>
+        <div class="content">Loading...</div>
+    </body>
+    <style>
+        .logo {
+            max-width: 100px;
+        }
+        body {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: #1d1d1d;
+            color: white;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+
+            font-family: "BBH Bartle", sans-serif;
+            font-weight: 700;
+            font-style: normal;
+        }
+    </style>
+</html>

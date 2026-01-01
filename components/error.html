@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'"
+        />
+        <link href="./styles.css" rel="stylesheet" />
+        <title>Sim Solutions Splash Screen</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <svg
+            class="icon"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 640 640"
+        >
+            <!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+            <path
+                d="M320 576C178.6 576 64 461.4 64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576zM320 384C302.3 384 288 398.3 288 416C288 433.7 302.3 448 320 448C337.7 448 352 433.7 352 416C352 398.3 337.7 384 320 384zM320 192C301.8 192 287.3 207.5 288.6 225.7L296 329.7C296.9 342.3 307.4 352 319.9 352C332.5 352 342.9 342.3 343.8 329.7L351.2 225.7C352.5 207.5 338.1 192 319.8 192z"
+            />
+        </svg>
+        <div class="content">Error</div>
+        <p>
+            Check that X-Plane is Online and the CDU Device is on the same
+            network.
+        </p>
+        <h1>Power Cycle to Continue</h1>
+    </body>
+    <style>
+        .icon {
+            max-width: 200px;
+            color: white;
+        }
+        body {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: #1d1d1d;
+            color: white;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+
+            font-family: "BBH Bartle", sans-serif;
+            font-weight: 700;
+            font-style: normal;
+        }
+    </style>
+</html>
